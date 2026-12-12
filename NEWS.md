@@ -1,5 +1,7 @@
 # shiny (development version)
 
+* `dateInput()` accepts `as.Date(NA)` as a blank starting value without a warning (#4149).
+
 # shiny 1.16.0
 
 ## Changes
